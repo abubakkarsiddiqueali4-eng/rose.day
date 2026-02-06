@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Happy Rose Day Mridusmita 🌹</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(to bottom right, #ff758c, #ff7eb3);
+            font-family: 'Segoe UI', sans-serif;
+            text-align: center;
+            color: white;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            max-width: 500px;
+        }
+
+        h1 {
+            font-size: 42px;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            font-size: 26px;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        .rose {
+            font-size: 60px;
+            margin: 20px 0;
+        }
+
+        footer {
+            margin-top: 20px;
+            font-size: 16px;
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="rose">🌹</div>
+        <h1>Happy Rose Day</h1>
+        <h2>My Love, Mridusmita</h2>
+        <p>
+            Like a rose, you fill my life with beauty, fragrance,  
+            and endless love.  
+            Every petal reminds me of your smile  
+            and every thorn teaches me how precious you are.
+        </p>
+        <p>
+            This rose is not just a flower,  
+            it’s my heart wrapped in love for you ❤️
+        </p>
+        <footer>
+            Forever yours 💕
+        </footer>
+    </div>
+</body>
+</html>
